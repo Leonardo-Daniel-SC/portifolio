@@ -39,6 +39,7 @@ a {
 }
 
 .cabecalho__nome {
+    
     color: var(--cor-fonte-secundaria);
     font-size: 2.5rem;
 }
@@ -60,6 +61,7 @@ a {
 }
 
 .container-perfil {
+    animation: inicializar .7s forwards;
     background-color: var(--background-color-principal);
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -98,4 +100,33 @@ a {
 
 .container-perfil img {
     width: 100%;
+}
+
+.digitando::after {
+    content: "|";
+    margin-left: 5px;
+    opacity: 1;
+    animation: piscar .5s infinite;
+}
+
+@keyframes piscar {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes inicializar {
+    from {
+        opacity: 0;
+        transform: translate3d(0, -60px, 0);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
 }

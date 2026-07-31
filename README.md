@@ -78,4 +78,4 @@ Novas seções, funcionalidades, animações e melhorias visuais serão adiciona
 Desenvolvido por **Leonardo Daniel**.
 
 * [Perfil GitHub](https://github.com/Leonardo-Daniel-SC)
-* [Portifólio](https://leonardo-daniel-sc.github.io/portifolio)
+* [Portifólio](https://portifolio-lac-psi.vercel.app/)

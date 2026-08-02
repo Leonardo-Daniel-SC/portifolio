@@ -11,7 +11,7 @@
     <header class="cabecalho">
         <h1 class="cabecalho__nome">Leonardo <span>Daniel</span></h1>
         <nav class="navegacao">
-            <ul class="navegacao__lista">
+            <ul aria-label="navegacao primaria" class="navegacao__lista">
                 <li class="lista__item"><a href="#inicio">Início</a></li>
                 <li class="lista__item"><a href="#sobre">Sobre</a></li>
                 <li class="lista__item"><a href="#resumo">Resumo</a></li>
@@ -19,6 +19,7 @@
                 <li class="lista__item"><a href="#pricing">Pricing</a></li>
                 <li class="lista__item"><a href="#contato">Contato</a></li>
             </ul>
+            <i id="fa-solid" class="fa-solid fa-bars"></i>
         </nav>
     </header>
     <section aria-label="seção curriculo download Leonardo" class="container container-perfil">
@@ -60,6 +61,36 @@
             </div>
         </article>
     </main>
+    <section class="servicos">
+        <div class="sobre__titulo">
+                <h1>Sobre Mim</h1>
+                <p>Perfil Profissional - Aqui tem tudo sobre mim</p>
+                <div aria-label="Seção apenas de ilustração de botões">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <div class="meus-servicos">
+                <ul aria-label="navegacao secundaria">
+                    <li>
+                        <i class="fa-sharp fa-solid fa-pen-to-square"></i>
+                        <h3>Desenvolvedor de Software</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum, perferendis?</p>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-globe"></i>
+                        <h3>Desenvolvedor Web</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum, perferendis?</p>
+                    </li>
+                    <li>
+                        <i class="fa-sharp fa-solid fa-palette"></i>
+                        <h3>UX/UI</h3>
+                        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum, perferendis?</p>
+                    </li>
+                </ul>
+            </div>
+    </section>
     <script src="/script.js"></script>
 </body>
 </html>

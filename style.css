@@ -5,6 +5,7 @@
     --fonte-secundaria: "Berkshire Swash", serif;
     --background-color-principal: #000000;
     --background-color-secundaria: #111111;
+    --background-color-terciaria: #151515;
     --cor-fonte-principal: #FFFFFF;
     --cor-fonte-secundaria: #DC3545;
     --cor-fonte-terciaria:  #FF5D56;
@@ -42,7 +43,6 @@ a {
 }
 
 .cabecalho__nome {
-    
     color: var(--cor-fonte-secundaria);
     font-size: 2.5rem;
 }
@@ -53,14 +53,31 @@ a {
 
 .navegacao__lista {
     display: flex;
-    gap: 10px;
+    gap: 30px;
     align-items: center;
 }
 
 .lista__item a {
-    padding: 10px;
     color: var(--cor-fonte-principal);
     font-size: 1.3rem;
+    width: 0px;
+    height: 0px;
+}
+
+.lista__item a::after {
+    content: "";
+    width: 10px;
+    height: 0px;
+    display: block;
+    border-bottom: 4px solid transparent;
+    transition: .5s;
+}
+
+.lista__item a:hover::after {
+    width: 100%;
+    height: 0px;
+    padding: 0px;
+    border-bottom: 4px solid var(--cor-fonte-secundaria);
 }
 
 .container-perfil {
@@ -273,5 +290,148 @@ main {
     
     to {
         transform: translate3d(0, 0, 0);
+    }
+}
+
+.servicos {
+    /* margin-top: -30px; */
+    padding: 60px;
+    background-color: var(--background-color-terciaria);
+}
+
+.meus-servicos {
+    padding: 60px;
+    color: var(--cor-fonte-principal);
+}
+
+.meus-servicos ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.meus-servicos ul li {
+    cursor: pointer;
+    border-radius: 6px;
+    position: relative;
+    padding: 10px;
+    display: grid;
+    gap: 30px;
+    text-align: center;
+    align-content: center;
+    max-width: 300px;
+    height: 300px;
+    background-color: #222;
+
+}
+
+.meus-servicos ul li i {
+    justify-self: center;
+    font-size: 2.3rem;
+    color: var(--cor-fonte-secundaria);
+}
+
+.meus-servicos ul li h3 {
+    font-size: 1.6rem;
+    font-family: var(--fonte-principal);
+    font-weight: 500;
+}
+
+.meus-servicos ul li p {
+    color: var(--cor-fonte-quinternaria);
+    font-size: 1.1rem;
+}
+
+.meus-servicos ul li::before {
+    content: "";
+    transition: .5s ease-in-out;
+    border-radius: 6px;
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    border-top: 2px solid transparent;
+    border-right: 2px solid transparent;
+}
+
+.meus-servicos ul li::after {
+    content: "";
+    transition: .5s ease-in-out;
+    border-radius: 6px;
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    bottom: -2px;
+    left: -2px;
+    border-bottom: 2px solid transparent;
+    border-left: 2px solid transparent;
+}
+
+.meus-servicos ul li:hover::before {
+    width: 100%;
+    height: 100%;
+    border-top: 2px solid red;
+    border-right: 2px solid red;
+}
+
+.meus-servicos ul li:hover::after {
+    width: 100%;
+    height: 100%;
+    border-bottom: 2px solid red;
+    border-left: 2px solid red;
+}
+
+/* Responsividade */
+
+@media (max-width: 992px) {
+    .container-perfil img {
+        display: none;
+    }
+
+    .container-perfil {
+        background-image: url(/img/perfil.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .navegacao__lista {
+        display: none;
+    } 
+
+    .ativado {
+        background: linear-gradient(rgba(43, 42, 42, 0.176), rgba(46, 46, 46, 0.724));
+        position: absolute;
+        display: grid;
+        top: 100px;
+        color: var(--cor-fonte-principal);
+        z-index: 1;
+        padding: 30px;
+        font-size: 1.6rem;
+        font-weight: 700;
+        border-radius: 0 0 4px 4px;
+        right: 20px;
+        animation: sobeSecao .8s ease-in-out forwards;
+    }
+
+    .cabecalho {
+        justify-content: space-between;
+        padding: 30px 70px;
+    }
+
+    .cabecalho i {
+        color: var(--cor-fonte-quarternaria);
+        font-size: 2.5rem;
+    }
+
+    .sobre img {
+        grid-column: 1/-1;
+        justify-self: center;
+    }
+
+    .sobre__conteudo {
+        grid-column: 1/-1;
     }
 }

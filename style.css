@@ -55,6 +55,7 @@ a {
     display: flex;
     gap: 30px;
     align-items: center;
+    margin-top: 25px;
 }
 
 .lista__item a {
@@ -382,6 +383,128 @@ main {
     height: 100%;
     border-bottom: 2px solid red;
     border-left: 2px solid red;
+}
+
+.meu-resumo {
+    color: var(--cor-fonte-principal);
+}
+
+.container__meu-resumo {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    gap: 10px;
+    align-items: start;
+}
+
+.container__meu-resumo h2 {
+    font-family: var(--fonte-principal);
+    font-size: 1.5rem;
+    background-color: var(--cor-fonte-terciaria);
+    justify-self: start;
+    padding: 10px;
+    border-radius: 3px;
+}
+
+.container__meu-resumo h2 i {
+    margin-right: 10px;
+}
+
+.experiencia {
+    margin-bottom: 30px;
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.educacao {
+    margin-bottom: 30px;
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.experiencia__conteudo ul {
+    color: var(--cor-fonte-terciaria);
+    gap: 10px;
+    display: flex;
+    cursor: pointer;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.experiencia__conteudo div {
+    background-color: #222;
+    padding: 40px;
+    position: relative;
+}
+
+.experiencia__conteudo div::before {
+    content: "";
+    border-right: 30px solid transparent;
+    border-bottom: 30px solid #222;
+    position: absolute;
+    top: -20px;
+    left: 30px;
+    display: inline-block;
+}
+
+.experiencia__conteudo div span {
+    color: var(--cor-fonte-secundaria);
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+}
+
+.experiencia__conteudo div h3 {
+    font-family: var(--fonte-principal);
+    margin: 10px 0;
+}
+
+.experiencia__conteudo div p {
+    color: var(--cor-fonte-quinternaria);
+    font-size: 1.1rem;
+}
+
+
+
+.educacao__conteudo ul {
+    color: var(--cor-fonte-terciaria);
+    gap: 10px;
+    display: flex;
+    cursor: pointer;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.educacao__conteudo div {
+    background-color: #222;
+    padding: 40px;
+    position: relative;
+}
+
+.educacao__conteudo div::before  {
+    content: "";
+    border-right: 30px solid transparent;
+    border-bottom: 30px solid #222;
+    position: absolute;
+    top: -20px;
+    left: 30px;
+    display: inline-block;
+}
+
+.educacao__conteudo div span {
+    color: var(--cor-fonte-secundaria);
+    font-family: var(--fonte-principal);
+    font-weight: 700;
+}
+
+.educacao__conteudo div h3 {
+    font-family: var(--fonte-principal);
+    margin: 10px 0;
+}
+
+.educacao__conteudo div p {
+    color: var(--cor-fonte-quinternaria);
+    font-size: 1.1rem;
 }
 
 /* Responsividade */

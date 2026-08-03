@@ -434,8 +434,18 @@ main {
 
 .experiencia__conteudo div {
     background-color: #222;
+    animation: ladoSecao .5s ease-in-out forwards;
+    display: none;
     padding: 40px;
     position: relative;
+}
+
+.experiencia__conteudo div.ativo {
+    display: block;
+}
+
+.experiencia__conteudo ul li.ativo {
+    color: #3E3D3D;
 }
 
 .experiencia__conteudo div::before {
@@ -464,8 +474,6 @@ main {
     font-size: 1.1rem;
 }
 
-
-
 .educacao__conteudo ul {
     color: var(--cor-fonte-terciaria);
     gap: 10px;
@@ -477,8 +485,18 @@ main {
 
 .educacao__conteudo div {
     background-color: #222;
+    animation: ladoSecao .5s ease-in-out forwards;
+    display: none;
     padding: 40px;
     position: relative;
+}
+
+.educacao__conteudo div.ativo {
+    display: block;
+}
+
+.educacao__conteudo ul li.ativo {
+    color: #3E3D3D;
 }
 
 .educacao__conteudo div::before  {

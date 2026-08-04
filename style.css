@@ -424,7 +424,7 @@ main {
 }
 
 .experiencia__conteudo ul {
-    color: var(--cor-fonte-terciaria);
+    color: #222;
     gap: 10px;
     display: flex;
     cursor: pointer;
@@ -445,7 +445,7 @@ main {
 }
 
 .experiencia__conteudo ul li.ativo {
-    color: #3E3D3D;
+    color: var(--cor-fonte-terciaria);
 }
 
 .experiencia__conteudo div::before {
@@ -475,7 +475,7 @@ main {
 }
 
 .educacao__conteudo ul {
-    color: var(--cor-fonte-terciaria);
+    color: #222;
     gap: 10px;
     display: flex;
     cursor: pointer;
@@ -496,7 +496,8 @@ main {
 }
 
 .educacao__conteudo ul li.ativo {
-    color: #3E3D3D;
+    color: var(--cor-fonte-terciaria);
+
 }
 
 .educacao__conteudo div::before  {

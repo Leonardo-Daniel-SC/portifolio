@@ -229,6 +229,7 @@ main {
     display: grid;
     grid-column: 1/-1;
     grid-template-columns: 1fr 1fr;
+    margin-bottom: 10px;
 }
 
 .sobre__texto h1 {
@@ -260,15 +261,26 @@ main {
     grid-column: 1/-1;
     gap: 15px;
     align-items: center;
+    color: var(--cor-fonte-quinternaria);
 }
 
 .sobre__info i {
     color: var(--cor-fonte-secundaria);
     display: inline-block;
     font-size: 1.5rem;
+    width: 25px;
+    margin-right: 10px;
 }
 
 .sobre__info p {
+    display: flex;
+    align-items: center;
+    font-size: .9rem;
+}
+
+.sobre__info a {
+    display: flex;
+    align-items: center;
     font-size: .9rem;
 }
 
@@ -387,6 +399,7 @@ main {
 
 .meu-resumo {
     color: var(--cor-fonte-principal);
+    margin-bottom: 50px;
 }
 
 .container__meu-resumo {
@@ -438,6 +451,9 @@ main {
     display: none;
     padding: 40px;
     position: relative;
+    width: 100%;
+    height: 250px;
+    box-sizing: border-box;
 }
 
 .experiencia__conteudo div.ativo {
@@ -489,6 +505,9 @@ main {
     display: none;
     padding: 40px;
     position: relative;
+    width: 100%;
+    height: 250px;
+    box-sizing: border-box;
 }
 
 .educacao__conteudo div.ativo {
@@ -575,5 +594,38 @@ main {
 
     .sobre__conteudo {
         grid-column: 1/-1;
+    }
+
+    .sobre__info {
+        display: flex;
+        flex-direction: column;
+        margin: 15px auto 0 auto;
+        align-items: flex-start;
+    }
+
+    .container__meu-resumo {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .experiencia {
+        margin-top: 20px;
+    }
+    .educacao {
+        margin-top: 40px;
+    }
+
+    .experiencia__conteudo div {
+        width: 100%;
+        height: 330px;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    .educacao__conteudo div {
+        width: 100%;
+        height: 270px;
+        padding: 25px 20px;
+        box-sizing: border-box;
     }
 }

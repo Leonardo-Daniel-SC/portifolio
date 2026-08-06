@@ -27,18 +27,18 @@
         </nav>
     </header>
 
-    <section aria-label="seção curriculo download Leonardo" class="container container-perfil">
+    <section aria-label="seção curriculo download Leonardo" class="container container-perfil" id="inicio">
         <div class="container-perfil__conteudo">
             <h2>Oi, eu sou...</h2>
             <h2 class="digitando">Desenvolvedor Backend e Frontend</h2>
             <p>Desde muito novo sou fascinado por computadores e pela capacidade que a tecnologia tem de transformar ideias em soluções reais. Por isso, hoje estou focado em construir uma carreira como Desenvolvedor Backend, desenvolvendo projetos, aprendendo novas tecnologias e evoluindo um pouco a cada dia.
             </p>
-            <a href="#" class="download">Download CV</a>
+            <a href="./assets/Leonardo_Daniel_curriculo.pdf" download="Leonardo_Daniel_curriculo.pdf" class="download">Download CV</a>
         </div>
         <img src="/img/perfil.png" alt="Foto de perfil">
     </section>
 
-    <main class="container-sobre">
+    <main class="container-sobre" id="sobre">
         <article aria-label="Seção sobre mim" class="sobre">
             <div class="sobre__titulo">
                 <h1>Sobre Mim</h1>
@@ -68,7 +68,7 @@
         </article>
     </main>
 
-    <section class="servicos">
+    <section class="servicos" id="portifolio">
         <div class="sobre__titulo">
             <h1>Portifólio</h1>
             <p>Projetos pessoais desenvolvidos.</p>
@@ -80,26 +80,61 @@
         </div>
         <div class="meus-servicos">
             <ul aria-label="navegacao secundaria">
-                <li>
-                    <i class="fa-sharp fa-solid fa-pen-to-square"></i>
-                    <h3>Desenvolvedor de Software</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum, perferendis?</p>
+                
+                <li id="controle-de-estoque">
+                    <a href="https://github.com/Leonardo-Daniel-SC/controle-estoque-python" target="_blank">
+                        <i class="fa-sharp fa-solid fa-pen-to-square"></i>
+                        <h3>Controle de Estoque</h3>
+                        <p>Sistema de Controle de Estoque desenvolvido em Python com banco de dados SQLite.</p>
+                    </a>
                 </li>
-                <li>
-                    <i class="fa-solid fa-globe"></i>
-                    <h3>Desenvolvedor Web</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum, perferendis?</p>
+                
+                <li id="lista-de-compras">
+                    <a href="https://github.com/Leonardo-Daniel-SC/lista-de-compras" target="_blank">
+                        <i class="fa-solid fa-globe"></i>
+                        <h3>Lista de Compras</h3>
+                        <p>Página web no formato de lista, desenvolvida com HTML, CSS e JavaScript.</p>
+                    </a>
                 </li>
-                <li>
-                    <i class="fa-sharp fa-solid fa-palette"></i>
-                    <h3>UX/UI</h3>
-                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Earum, perferendis?</p>
+                
+                <li id="numero-secreto">
+                    <a href="https://github.com/Leonardo-Daniel-SC/Jogo-numero-secreto" target="_blank">
+                        <i class="fa-sharp fa-solid fa-palette"></i>
+                        <h3>Número Secreto</h3>
+                        <p>Jogo desenvolvido com HTML, CSS e JavaScript. Tente adivinhar o número secreto gerado aleatoriamente.</p>
+                    </a>
                 </li>
+                
+                <li id="show-motor">
+                    <a href="https://github.com/Leonardo-Daniel-SC/ShowMotor" target="_blank">
+                        <i class="fa-sharp fa-solid fa-palette"></i>
+                        <h3>ShowMotor</h3>
+                        <p>Página web desenvolvida para apresentar um catálogo de motos elétricas modernas.</p>
+                    </a>
+                </li>
+                
+                <li id="code-connect">
+                    <a href="https://github.com/Leonardo-Daniel-SC/pagina-com-javascript-assincrono" target="_blank">
+                        <i class="fa-sharp fa-solid fa-palette"></i>
+                        <h3>CodeConnect</h3>
+                        <p>Página web inspirada em plataformas de compartilhamento de projetos, onde o usuário pode cadastrar um projeto.</p>
+                    </a>
+                </li>
+                               
+                <li id="arduino">
+                    <a href="https://github.com/Leonardo-Daniel-SC/AstroLab" target="_blank">
+                        <i class="fa-sharp fa-solid fa-palette"></i>
+                        <h3>AstroLab</h3>
+                        <p>Sistema embarcado desenvolvido em Arduino para monitoramento de ambiente em missões espaciais.</p>
+                    </a>
+                </li>
+                
             </ul>
+            <a id="ver-projetos" href="#">Ver mais projetos</a>
         </div>
     </section>
 
-    <div class="meu-resumo">
+    <div class="meu-resumo" id="resumo">
         <div class="sobre__titulo">
             <h1>Meu Resumo</h1>
             <p>Um pouco da experiência construída durante a minha trajetória.</p>
@@ -158,10 +193,6 @@
             </div>
         </div>
     </div>
-    
-    <footer class="rodape">
-
-    </footer>
 
     <script src="/script.js"></script>
 </body>

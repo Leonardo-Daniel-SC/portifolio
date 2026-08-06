@@ -22,6 +22,10 @@
     text-decoration: none;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: var(--background-color-principal);
     line-height: 1.5;
@@ -35,11 +39,20 @@ a {
 }
 
 .cabecalho {
-    background-color: var(--background-color-principal);
-    padding: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
     display: flex;
     align-items: center;
     justify-content: space-around;
+    background-color: rgba(0,0,0,0.7);
+    padding: 10px 40px;
+}
+
+#fa-solid {
+    display: none;
 }
 
 .cabecalho__nome {
@@ -55,7 +68,7 @@ a {
     display: flex;
     gap: 30px;
     align-items: center;
-    margin-top: 25px;
+    margin-top: 10px;
 }
 
 .lista__item a {
@@ -318,43 +331,91 @@ main {
 }
 
 .meus-servicos ul {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
     gap: 20px;
     align-items: center;
     justify-content: center;
 }
 
-.meus-servicos ul li {
+.meus-servicos ul li{
     cursor: pointer;
     border-radius: 6px;
+    background-color: #222;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.meus-servicos ul li a {
     position: relative;
     padding: 10px;
     display: grid;
-    gap: 30px;
+    grid-template: 1/-1 ;
     text-align: center;
     align-content: center;
     max-width: 300px;
     height: 300px;
-    background-color: #222;
-
 }
 
-.meus-servicos ul li i {
+
+
+#controle-de-estoque {
+    background-image: url("/img/controleDeEstoque.png");
+    background-size: 100%;
+}
+#lista-de-compras {
+    background-image: url("/img/lista-de-compras.png");
+    background-size: 100%;
+}
+#numero-secreto {
+    background-image: url("/img/numero-secreto.png");
+    background-size: 100%;
+}
+#show-motor {
+    background-image: url("/img/showMotor.png");
+    background-size: 100%;
+}
+#code-connect {
+    background-image: url("/img/codeConnect.png");
+    background-size: 100%;
+}
+#arduino {
+    background-image: url("/img/arduino.png");
+    background-size: 100%;
+}
+
+#ver-projetos {
+    background-color: #222;
+    display: flex;
+    justify-self:flex-end;
+    margin: 15px 10px 0 0;
+    padding: 10px 20px;
+    border-radius: 4px;
+    color: var(--cor-fonte-quinternaria);
+    display: none;
+}
+
+.meus-servicos ul li a i {
     justify-self: center;
     font-size: 2.3rem;
     color: var(--cor-fonte-secundaria);
+    display: none;
 }
 
-.meus-servicos ul li h3 {
+.meus-servicos ul li a h3 {
     font-size: 1.6rem;
     font-family: var(--fonte-principal);
     font-weight: 500;
+    margin-top: 80px;
 }
 
-.meus-servicos ul li p {
+.meus-servicos ul li a p {
     color: var(--cor-fonte-quinternaria);
     font-size: 1.1rem;
+}
+
+.meus-servicos ul li::before, .meus-servicos ul li::after {
+    pointer-events: none;
 }
 
 .meus-servicos ul li::before {
@@ -545,9 +606,17 @@ main {
     font-size: 1.1rem;
 }
 
+.download:hover {
+    background-color: #222;
+}
+
 /* Responsividade */
 
 @media (max-width: 992px) {
+    #fa-solid {
+        display: block;
+    }
+
     .container-perfil img {
         display: none;
     }
@@ -580,7 +649,7 @@ main {
     .cabecalho {
         justify-content: space-between;
         padding: 30px 70px;
-    }
+        }
 
     .cabecalho i {
         color: var(--cor-fonte-quarternaria);
@@ -627,5 +696,53 @@ main {
         height: 270px;
         padding: 25px 20px;
         box-sizing: border-box;
+    }
+
+    .meus-servicos ul li {
+        width: 100%;
+        max-width: 320px;
+        padding: 0;
+    }
+
+    .meus-servicos ul li a {
+        justify-content: center;
+        width: 100%;
+        max-width: 320px;
+        min-height: 300px;
+        height: auto;
+    }
+
+    .meus-servicos ul li a h3 {
+        margin-top: 100px;
+    }
+
+    #show-motor a h3 {
+        margin-top: 80px;    
+    }
+
+    #ver-projetos {
+        justify-self: center;
+    }
+}
+
+@media (max-width: 500px) {
+    #fa-solid {
+        font-size: 1.5rem;
+    }
+
+    .meus-servicos ul li a h3 {
+        margin-top: 80px;
+    }
+    
+    .cabecalho {
+        top: 0;
+    }
+
+    .cabecalho__nome {
+        font-size: 1.5rem;
+    }
+
+    .lista__item a {
+        font-size: 1.1rem;
     }
 }

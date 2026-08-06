@@ -1,5 +1,3 @@
-
-
 function escrevendoLetra(){
     const titulo = document.querySelector(".digitando");
     function ativarLetra(elemento) {

@@ -31,7 +31,6 @@ body {
     line-height: 1.5;
     max-width: 1200px;
     margin: 0 auto;
-    /* font-family: var(--fonte-principal); */
 }
 
 a {
@@ -192,7 +191,7 @@ main {
     font-size: 2.5rem;
     color: var(--cor-fonte-terciaria);
     margin-bottom: 15px;
-    font-family: var(--fonte-secundaria), cursive;
+    font-family: var(--fonte-secundaria);
 }
 
 .sobre__titulo p {
@@ -320,7 +319,6 @@ main {
 }
 
 .servicos {
-    /* margin-top: -30px; */
     padding: 60px;
     background-color: var(--background-color-terciaria);
 }
@@ -611,7 +609,6 @@ main {
 }
 
 /* Responsividade */
-
 @media (max-width: 992px) {
     #fa-solid {
         display: block;
